@@ -35,4 +35,4 @@ const Login19 = () => {
     </div>
   );
 };
-export default Login;
+export default Login19;
