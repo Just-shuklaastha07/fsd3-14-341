@@ -5,10 +5,12 @@
 // the tag must be closed
 // component first character must be capital letter
 
+import Login from "./components/Login.jsx";
 import MyButton from "./components/MyButton.jsx";
 import Products from "./components/Products.jsx";
 
 export default function App() {
-  return <Products />;
+ // return <Products />;
+ return <Login/>;
 
 }
