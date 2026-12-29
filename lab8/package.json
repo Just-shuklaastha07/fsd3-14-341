@@ -1,0 +1,30 @@
+{
+  "name": "fsd",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+ "scripts": {
+  "start": "node app.js",
+  "dev": "node --watch app.js"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Just-shuklaastha07/FSD-CSE14.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Just-shuklaastha07/FSD-CSE14/issues"
+  },
+  "homepage": "https://github.com/Just-shuklaastha07/FSD-CSE14#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.15"
+  },
+  "dependencies": {
+    "@apollo/server": "^6.0.1",
+    "express": "^5.3.0",
+    "graphql": "^17.2.0"
+  }
+}
